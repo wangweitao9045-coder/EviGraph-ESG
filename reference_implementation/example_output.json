@@ -1,0 +1,32 @@
+{
+  "decision": {
+    "score": 1,
+    "explanation": "A percentage is reported.",
+    "sources": [
+      {
+        "path": [
+          "DEMO",
+          2020,
+          "S",
+          "S09",
+          "p1"
+        ],
+        "location": "page 2",
+        "block": "b1"
+      }
+    ]
+  },
+  "scores": [
+    {
+      "E": 0,
+      "S": 0.05263157894736842,
+      "G": 0
+    },
+    0.017543859649122806
+  ],
+  "synthetic_stability": {
+    "stability": 0.3333333333333333,
+    "usable": 1,
+    "empty": 1
+  }
+}
